@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@import '@skeletonlabs/skeleton';
+@import '@skeletonlabs/skeleton-react';
+
+@import '@skeletonlabs/skeleton/themes/catppuccin';
+@import '@skeletonlabs/skeleton/themes/dracula';
+@import '@skeletonlabs/skeleton/themes/rosepine';
+@import './themes/tokyo-night.css';
+@import './themes/nord.css';
+@import './themes/gruvbox.css';
+
+[data-theme] {
+  --radius-container: 0.625rem;
+  --radius-base: 0.3125rem;
+}
+
+body {
+  background-image: radial-gradient(
+    at 50% 0%,
+    color-mix(in oklab, var(--color-primary-500) 28%, transparent) 0px,
+    transparent 55%
+  );
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+html {
+  scroll-behavior: smooth;
+}

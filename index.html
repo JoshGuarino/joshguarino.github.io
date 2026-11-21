@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="catppuccin" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Josh Guarino, Software Engineer & Builder." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Josh Guarino" />
+    <meta property="og:title" content="Josh Guarino" />
+    <meta property="og:description" content="Software Engineer | Mental Health Advocate | Internet plumber." />
+    <meta property="og:url" content="https://joshguarino.github.io" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/jpeg" href="/phoenix.jpg" />
+    <title>Josh Guarino</title>
+    <script>
+      (function () {
+        var theme = localStorage.getItem('theme');
+        if (theme) document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
