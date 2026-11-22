@@ -28,4 +28,15 @@ body {
 
 html {
   scroll-behavior: smooth;
+  font-size: 112.5%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
 }

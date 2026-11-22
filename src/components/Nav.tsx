@@ -1,20 +1,21 @@
 import { siGithub } from 'simple-icons'
 import { Coffee, Mail } from 'lucide-react'
+import { NavLink } from 'react-router-dom'
 import { profile } from '../content'
 import { ThemeSwitcher } from './ThemeSwitcher'
 
 const links = [
-  { href: '#about', label: 'About' },
-  { href: '#projects', label: 'Projects' },
-  { href: '#contact', label: 'Contact' },
+  { to: '/about', label: 'About' },
+  { to: '/projects', label: 'Projects' },
+  { to: '/contact', label: 'Contact' },
 ]
 
 export function Nav() {
   return (
     <header className="sticky top-0 z-50 border-b border-surface-800 bg-surface-950/80 backdrop-blur">
-      <nav className="mx-auto flex w-full max-w-6xl items-center justify-between gap-6 px-6 py-3 md:px-10">
+      <nav className="mx-auto flex w-full max-w-7xl items-center justify-between gap-6 px-6 py-3 md:px-10">
         <div className="flex items-center gap-6">
-          <a href="#top" aria-label={profile.name} className="shrink-0">
+          <NavLink to="/" aria-label={profile.name} className="shrink-0">
             <img
               src="/phoenix.jpg"
               alt=""
@@ -22,13 +23,18 @@ export function Nav() {
               height={48}
               className="size-12 rounded-full object-cover ring-2 ring-primary-500/40"
             />
-          </a>
+          </NavLink>
           <ul className="hidden gap-1 text-sm lg:flex">
             {links.map((link) => (
-              <li key={link.href}>
-                <a href={link.href} className="btn hover:preset-tonal text-surface-300">
+              <li key={link.to}>
+                <NavLink
+                  to={link.to}
+                  className={({ isActive }) =>
+                    `btn text-surface-300 hover:preset-tonal ${isActive ? 'preset-tonal' : ''}`
+                  }
+                >
                   {link.label}
-                </a>
+                </NavLink>
               </li>
             ))}
           </ul>

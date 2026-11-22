@@ -4,9 +4,11 @@ import { usePrefersReducedMotion, useInView } from '../hooks/useMotion'
 type TypewriterProps = {
   text: string
   speed?: number
+  /** Reports when typing has finished. Fires immediately when reduced motion is on. */
+  onComplete?: () => void
 }
 
-export function Typewriter({ text, speed = 50 }: TypewriterProps) {
+export function Typewriter({ text, speed = 70, onComplete }: TypewriterProps) {
   const { ref, inView } = useInView<HTMLSpanElement>(true)
   const reduced = usePrefersReducedMotion()
   const [count, setCount] = useState(0)
@@ -19,6 +21,11 @@ export function Typewriter({ text, speed = 50 }: TypewriterProps) {
 
   const visible = reduced ? text.length : count
   const typing = visible < text.length
+  const finished = visible >= text.length
+
+  useEffect(() => {
+    if (inView && finished) onComplete?.()
+  }, [inView, finished, onComplete])
 
   return (
     <span ref={ref}>

@@ -1,9 +1,9 @@
 import { profile, projects } from '../content'
-import { Section } from './Section'
+import { Page } from '../components/Page'
 
 export function Projects() {
   return (
-    <Section id="projects" command="ls projects/" title="Projects">
+    <Page command="ls projects/" title="Projects">
       {projects.length === 0 ? (
         <p className="text-surface-400">
           Projects couldn't be loaded for this build. See them all on{' '}
@@ -43,6 +43,6 @@ export function Projects() {
       >
         View all on GitHub →
       </a>
-    </Section>
+    </Page>
   )
 }

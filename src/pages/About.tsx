@@ -1,11 +1,11 @@
 import { profile } from '../content'
-import { Section } from './Section'
+import { Page } from '../components/Page'
 
 export function About() {
   return (
-    <Section id="about" command="cat about.md" title="About">
+    <Page command="cat about.md" title="About">
       <div className="grid gap-12 md:grid-cols-5">
-        <div className="space-y-5 text-lg leading-relaxed text-surface-300 md:col-span-3">
+        <div className="space-y-6 text-xl leading-relaxed text-surface-300 md:col-span-3">
           {profile.bio.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
@@ -21,12 +21,12 @@ export function About() {
               key={stat.label}
               className="card preset-filled-surface-100-900 flex items-baseline gap-4 border border-surface-700 p-6"
             >
-              <dd className="text-4xl font-bold text-primary-400">{stat.value}</dd>
-              <dt className="text-sm text-surface-400">{stat.label}</dt>
+              <dd className="text-5xl font-bold text-primary-400">{stat.value}</dd>
+              <dt className="text-base text-surface-400">{stat.label}</dt>
             </div>
           ))}
         </dl>
       </div>
-    </Section>
+    </Page>
   )
 }

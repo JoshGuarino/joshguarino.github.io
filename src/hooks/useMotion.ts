@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
-export function useInView<T extends Element>(once = false) {
-  const ref = useRef<T>(null)
+export function useInView<T extends Element>(once = false) {  const ref = useRef<T>(null)
   const [inView, setInView] = useState(false)
 
   useEffect(() => {
