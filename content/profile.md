@@ -4,6 +4,7 @@ headline: Software Engineer | Mental Health Advocate | Internet plumber.
 status: Building a larger project in stealth
 email: jguarino722@gmail.com
 github: https://github.com/JoshGuarino
+linkedin: https://www.linkedin.com/in/josh-guarino/
 buyMeACoffee: https://www.buymeacoffee.com/JoshGuarino
 stats:
   - value: 12+
