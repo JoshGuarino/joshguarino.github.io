@@ -1,7 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
-import { Home } from './components/Home'
+import { Home } from './pages/Home'
 import { About } from './pages/About'
 import { Projects } from './pages/Projects'
 import { Contact } from './pages/Contact'

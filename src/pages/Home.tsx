@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { profile } from '../content'
-import { Reveal } from './Reveal'
-import { Typewriter } from './Typewriter'
+import { Reveal } from '../components/Reveal'
+import { Typewriter } from '../components/Typewriter'
 
 export function Home() {
   const firstName = profile.name.split(' ')[0]
